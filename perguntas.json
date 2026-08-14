@@ -1,0 +1,74 @@
+[
+  {
+    "nivel": "Fácil",
+    "enunciado": "Quantos anos tem a Isabela?",
+    "alternativas": [
+      "18",
+      "17",
+      "16",
+      "15"
+    ],
+    "correta": 1,
+    "explicacao": "A Isabela tem  17 anos."
+  },
+  {
+    "nivel": "Fácil",
+    "enunciado": "Qual é o sobrenome da Isabela?",
+    "alternativas": [
+      "Kamogawa de Souza",
+      "Oliveira Sousa",
+      "Costa oliveira",
+      "Alves de Silva"
+    ],
+    "correta": 0,
+    "explicacao": "O sobrenome de Isabela é Kamogawa de Souza."
+  },
+  {
+    "nivel": "Médio",
+    "enunciado": "Qual é a data de nascimento de Isabela?",
+    "alternativas": [
+      "01/05",
+      "12/06",
+      "25/12",
+      "20/08"
+    ],
+    "correta": 1,
+    "explicacao": "A Isabela nasceu no dia 12/06."
+  },
+  {
+    "nivel": "Médio",
+    "enunciado": "Qual o nome da irmã mais nova de Isabela?",
+    "alternativas": [
+      "Olivia",
+      "Mariana",
+      "Fabiane",
+      "Carol"
+    ],
+    "correta": 2,
+    "explicacao": "O nome da irmã mais nova de Isabela é Fabiane ."
+  },
+  {
+    "nivel": "Difícil",
+    "enunciado": "O nome da mãe de Isabela?",
+    "alternativas": [
+      "Marcia",
+      "Maria",
+      "Mariana",
+      "Marcela"
+    ],
+    "correta": 0,
+    "explicacao": "é Marcia"
+  },
+  {
+    "nivel": "Difícil",
+    "enunciado": "Qual é o nome do primo materno?",
+    "alternativas": [
+      "Carlos",
+      "Igor",
+      "Lucas",
+      "Pedro"
+    ],
+    "correta": 2,
+    "explicacao": "é Lucas"
+  }
+] 
